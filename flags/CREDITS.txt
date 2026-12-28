@@ -1,0 +1,18 @@
+Drapeaux du jeu Mi-temps
+
+- Drapeaux d'États et de territoires : flagcdn.com (images libres, domaine public).
+- Drapeaux historiques ou régionaux, tirés de Wikimedia Commons (fichiers redimensionnés à 160 px) :
+  aboriginal.png  Australian Aboriginal Flag.svg - domaine public
+  qc.png          Flag of Quebec.svg - domaine public
+  acadie.png      Flag of Acadia.svg - CC0
+  basque.png      Flag of the Basque Country.svg - CC BY-SA 2.5, auteur : Daniele Schirmo
+  catalonia.png   Flag of Catalonia.svg - domaine public
+  galicia.png     Flag of Galicia.svg - domaine public
+  andalusia.png   Flag of Andalusia.svg - domaine public
+  xt.png          Flag of Tibet.svg - domaine public
+  ru1900.png      Flag of Russia (1858-1896).svg - domaine public
+  su.png          Flag of the Soviet Union.svg - domaine public
+  yu.png          Flag of Yugoslavia (1946-1992).svg - domaine public
+  fr1826.png      Flag of France (1814-1830).svg - domaine public
+  maori.png       Tino Rangatiratanga Maori sovereignty movement flag.svg - domaine public
+  cs.png          drapeau de la Tchécoslovaquie, identique à celui de la Tchéquie actuelle (cz.png)

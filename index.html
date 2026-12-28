@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Parkours de culture générale</title>
+<meta name="claude:search" content="Jeu de culture générale en français pour une pause de tutorat : une photo mystère à situer sur une carte (et parfois à dater), puis des questions sur le pays découvert, dont une devinette de drapeau. Écran large et tactile, grands boutons, thème sombre. Proche d'un quiz d'histoire-géographie façon TimeGuessr.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <button id="btnHome" class="ghost" aria-label="Retour à l'accueil">Accueil</button>
+  <span id="chrono" class="chrono" title="Durée de la partie" aria-hidden="true"></span>
+  <nav id="steps" aria-label="Étapes"></nav>
+  <span id="score" class="scorechip"></span>
+</header>
+<main id="app"></main>
+<footer id="foot"></footer>
+<script src="data/pool.js"></script>
+<script src="data/q1.js"></script>
+<script src="data/q1r.js"></script>
+<script src="data/q2.js"></script>
+<script src="data/q3.js"></script>
+<script src="data/q4.js"></script>
+<script src="data/m3.js"></script>
+<script src="data/oeuvres.js"></script>
+<script src="data/q5.js"></script>
+<script>if(/[?&]q5set=c/.test(location.search)){document.write('<script src="tri/q5_data.js"><\/script><script>window.Q5=window.Q5C;<\/script>');}</script>
+<script>if(/[?&]q4set=i/.test(location.search)){document.write('<script src="tri/q4i_data.js"><\/script><script>window.Q4=window.Q4I;<\/script>');}</script>
+<script src="data/ne-names.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
